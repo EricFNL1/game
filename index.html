@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Index</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="top">
+      <h1>Desbloqueie nossas memórias 💘</h1>
+      <p id="subtitle">Acerte para liberar a próxima lembrança.</p>
+    </header>
+
+    <section class="progress">
+      <div class="bar"><div id="barFill"></div></div>
+      <small><span id="score">0</span>/<span id="total">0</span> memórias desbloqueadas</small>
+    </section>
+
+    <section id="questionBox" class="question">
+      <h2 id="questionText"></h2>
+      <div id="options" class="options"></div>
+      <p id="feedback" class="feedback"></p>
+    </section>
+
+    <section id="memoryBox" class="memory hidden">
+      <img id="memoryImg" alt="Foto desbloqueada" />
+      <p id="memoryMsg"></p>
+      <button id="nextBtn" class="btn">Próxima</button>
+    </section>
+
+    <section id="endBox" class="end hidden">
+      <h2>Final desbloqueado 🥹💖</h2>
+      <p id="finalText"></p>
+      <button id="restartBtn" class="btn secondary">Jogar de novo</button>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
